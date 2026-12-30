@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-label="Ankur, computer science student exploring AI and software engineering">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101721"/><stop offset="1" stop-color="#172b32"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9acdd3" stroke-opacity=".07"/></pattern></defs>
+  <rect width="960" height="244" rx="18" fill="url(#bg)"/><rect width="960" height="244" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="958" height="242" rx="17" fill="none" stroke="#304753"/>
+  <rect x="38" y="44" width="4" height="156" rx="2" fill="#69dac1"/>
+  <text x="64" y="65" font-family="monospace" font-size="13" font-weight="600" letter-spacing="3" fill="#69dac1">DEVELOPER PORTFOLIO</text>
+  <text x="60" y="131" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2" fill="#f1f5f9">Ankur</text>
+  <text x="65" y="168" font-family="Arial, sans-serif" font-size="21" fill="#b9c9d5">Computer Science · AI &amp; Machine Learning</text>
+  <text x="65" y="203" font-family="monospace" font-size="14" fill="#86a3ad">LEARN / BUILD / ITERATE</text>
+  <g transform="translate(713 41)" fill="none" stroke="#69dac1" stroke-width="2"><circle cx="99" cy="80" r="70" stroke-opacity=".3"/><circle cx="99" cy="80" r="48" stroke-opacity=".15"/><path d="M82 58L58 80l24 22M116 58l24 22-24 22M108 48l-18 64" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/><path d="M99 10V0M99 150v10M29 80H19M169 80h10" stroke-opacity=".6"/></g>
+  <circle cx="925" cy="22" r="4" fill="#69dac1"/>
+</svg>
